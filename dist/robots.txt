@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://albasti.qzz.io/sitemap.xml
