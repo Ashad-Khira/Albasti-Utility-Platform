@@ -1,43 +1,68 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" class="dark">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#090d16" />
-    <title>Albasti Utility Platform | Free Online Developer & Utility Tools</title>
-    
+    <title>
+      Albasti Utility Platform | Free Online Developer & Utility Tools
+    </title>
+
     <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
     <!-- Dark Mode Script to Prevent Flash -->
     <script>
-      (function() {
+      (function () {
         try {
-          var theme = localStorage.getItem('albasti_theme');
-          var supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches;
-          if (theme === 'dark' || (!theme && supportDarkMode) || theme === 'system') {
-            if (theme === 'system') {
-              if (supportDarkMode) document.documentElement.classList.add('dark');
-              else document.documentElement.classList.remove('dark');
+          var theme = localStorage.getItem("albasti_theme");
+          var supportDarkMode = window.matchMedia(
+            "(prefers-color-scheme: dark)",
+          ).matches;
+          if (
+            theme === "dark" ||
+            (!theme && supportDarkMode) ||
+            theme === "system"
+          ) {
+            if (theme === "system") {
+              if (supportDarkMode)
+                document.documentElement.classList.add("dark");
+              else document.documentElement.classList.remove("dark");
             } else {
-              document.documentElement.classList.add('dark');
+              document.documentElement.classList.add("dark");
             }
           } else {
-            document.documentElement.classList.remove('dark');
+            document.documentElement.classList.remove("dark");
           }
         } catch (e) {}
       })();
     </script>
     <script type="module" crossorigin src="/assets/index-B25Hl8VE.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/vendor-BNboLaEv.js">
-    <link rel="modulepreload" crossorigin href="/assets/lucide-DNU0D4x0.js">
-    <link rel="modulepreload" crossorigin href="/assets/utilities-Cs76Pmbs.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-31LFy2y6.css">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-BNboLaEv.js" />
+    <link rel="modulepreload" crossorigin href="/assets/lucide-DNU0D4x0.js" />
+    <link
+      rel="modulepreload"
+      crossorigin
+      href="/assets/utilities-Cs76Pmbs.js"
+    />
+    <link rel="stylesheet" crossorigin href="/assets/index-31LFy2y6.css" />
+    
+    <!-- Google Ads -->
+    <script
+      async
+      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3582693361930205"
+      crossorigin="anonymous"
+    ></script>
   </head>
-  <body class="bg-background text-foreground min-h-screen antialiased selection:bg-primary/20 selection:text-primary">
+  <body
+    class="bg-background text-foreground min-h-screen antialiased selection:bg-primary/20 selection:text-primary"
+  >
     <div id="root"></div>
   </body>
 </html>
